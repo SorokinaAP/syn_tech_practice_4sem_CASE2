@@ -1,0 +1,75 @@
+
+body {
+    /* Линейный градиент для фона */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 100vh; /* На всю высоту окна браузера */
+    /* Используем flexbox для центрирования */
+    display: flex;
+    justify-content: center; /* По горизонтали */
+    align-items: center; /* По вертикали */
+}
+
+/* Контейнер для центрирования всего содержимого */
+.centerContainer {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.2); /* Полупрозрачный фон */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Стили для окна отображения результата */
+.displayWindow {
+    width: 200px;
+    height: 100px;
+    background-color: red; /* Начальный цвет для нуля */
+    margin: 20px auto; /* Автоотступы для центрирования */
+    border-radius: 15px;
+    display: flex; /* Для легкого центрирования текста */
+    justify-content: center;
+    align-items: center;
+    font-size: 48px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    transition: background-color 0.3s ease; /* Плавная смена цвета */
+}
+
+/* Стили для кнопок */
+.btn {
+    font-size: 32px;
+    width: 70px;
+    height: 70px;
+    margin: 10px;
+    border: none; /* Убираем стандартную рамку */
+    border-radius: 15px; /* Скругление 15 пикселей */
+    background: linear-gradient(45deg, #ff6b6b, #feca57); /* Градиент для кнопок */
+    color: white;
+    font-weight: bold;
+    cursor: pointer; /* Меняем курсор на ладошку */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.1s ease; /* Для эффекта нажатия */
+}
+
+/* Эффект при наведении на кнопку */
+.btn:hover {
+    transform: scale(1.05); /* Чуть-чуть увеличиваем */
+}
+
+/* Стиль для неактивной кнопки */
+.btn:disabled {
+    opacity: 0.5; /* Делаем полупрозрачной */
+    cursor: not-allowed; /* Курсор "нельзя" */
+    transform: none; /* Убираем увеличение */
+}
+
+/* Стили для окна с сообщением */
+.messageWindow {
+    margin-top: 20px;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    min-height: 30px; /* Резервируем место под сообщение */
+}
